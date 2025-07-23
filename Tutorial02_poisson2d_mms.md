@@ -7,22 +7,26 @@ Verification and Validation*, Roache, 1998). The idea behind is to manufacture a
 
 ## MMS functions
 Let's modify slightly the Poisson equation in [Tutorial 1](./Tutorial01_poisson1d) such that it becomes the steady-state temperature diffusion equation
-$$
-\nabla\cdot(k\nabla T) = f,\tag{1}
-$$
+
+$$\nabla\cdot(k\nabla T) = f\tag{1}$$
+
 where $k$ is conductivity, $T$ is temperature, and $f$ is a source term.
 
 The method of manufactured solutions works in the following way
 1. Assign synthetic (MMS) functions to $k, T$ and calculate $f$ such that Equation~\eqref{eq:diffT} is satisfied. For example,
-$$k_\text{MMS} = k_0+\sin(2\pi x)\sin(2\pi z), \tag{2}$$
-$$T_\text{MMS} = \cos(2\pi x)\sin(2 \pi z), \tag{3}$$
-$$f_\text{MMS} = \text{diff}(k_\text{MMS}*\text{diff}(T_\text{MMS},x),x)+\text{diff}(k_\text{MMS}*\text{diff}(T_\text{MMS},z),z),\tag{4}$$
+
+$$k_\text{MMS} = k_0+\sin(2\pi x)\sin(2\pi z) \tag{2}$$
+
+$$T_\text{MMS} = \cos(2\pi x)\sin(2 \pi z) \tag{3}$$
+
+$$f_\text{MMS} = \text{diff}(k_\text{MMS}*\text{diff}(T_\text{MMS},x),x)+\text{diff}(k_\text{MMS}*\text{diff}(T_\text{MMS},z),z)\tag{4}$$
+
 and take $k_0=2$. The solution for $f_\text{MMS}$ can be obtained using [SymPy/python](https://www.sympy.org/en/index.html).
 
 2. The *numerical* solution is obtained by discretising the equation
-$$
-\nabla\cdot(k_\text{MMS}\nabla T) = f_\text{MMS},\tag{5}
-$$
+
+$$\nabla\cdot(k_\text{MMS}\nabla T) = f_\text{MMS}\tag{5}$$
+
 and applying MMS Dirichlet boundary conditions. 
 
 3. Since the *analytical* solution is $T_\text{MMS}$, one could easily do an error convergence test.

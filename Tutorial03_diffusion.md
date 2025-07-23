@@ -1,9 +1,9 @@
 # Tutorial 3. 2-D Time-dependent diffusion equation
 
 The temperature diffusion equation is given by 
-$$
-\rho c_p\frac{\partial T}{\partial t}-\nabla\cdot(k\nabla T) = f,\tag{1}
-$$
+
+$$\rho c_p\frac{\partial T}{\partial t}-\nabla\cdot(k\nabla T) = f\tag{1}$$
+
 where $\rho$ is density, $c_p$ is heat capacity, $k$ is conductivity, $T$ is temperature, and $f$ is a source term.
 
 In this tutorial, we will extend the problem in [Tutorial 2](./Tutorial02_poisson2d_mms) to include the time derivative (i.e., time discretisation and a time loop). First set the following before `FDPDESetUp()`

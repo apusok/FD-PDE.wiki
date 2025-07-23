@@ -5,18 +5,19 @@ The problem we want to solve in this tutorial is the following: a sphere of radi
 <img src="figs/sinking_sphere.png" width="60%" />
 
 The equations for conservation of mass and momentum for fluid flow (Stokes equations), assuming incompressibility and neglecting thermal diffusion, are given by
-$$
--\nabla P + \nabla \cdot \eta\left(\nabla \textbf{v}+\nabla\textbf{v}^T\right)+\rho \textbf{g} = 0,\tag{1}
-$$
-$$
-\nabla \cdot \textbf{v} = 0,\tag{2}
-$$
+
+$$-\nabla P + \nabla \cdot \eta\left(\nabla \textbf{v}+\nabla\textbf{v}^T\right)+\rho \textbf{g} = 0\tag{1}$$
+
+$$\nabla \cdot \textbf{v} = 0\tag{2}$$
+
 where $P$ is pressure, $\textbf{v}$ is velocity, $\eta$ is viscosity, $\rho$ is density, and $\textbf{g}$ is the gravitational acceleration.
 
 We can assume free-slip boundary conditions on all boundaries. That is 1) normal velocity is zero, 2) shear stress is zero.
 
 ## Setting up the problem
-**Ex 1**: Non-dimensionalize the Eqs. (1) and (2) using the following scales: $[x] = H, [\rho]=\rho_0, [P] = \rho_0 g H$. What would be a good choice for the velocity scale and time scale? Hint: Stokes velocity.
+**Ex 1.1**: Non-dimensionalize the Eqs. (1) and (2) using the following scales: $[x] = H, [\rho]=\rho_0, [P] = \rho_0 g H$. What would be a good choice for the velocity scale and time scale? Hint: Stokes velocity.
+
+**Ex 1.2**: What are the FD-PDE Coefficients for this problem and where are they located on the staggared grid? Check wiki for [FDPDE_STOKES](./fdpde_stokes).
 
 In this tutorial, we will 
 - couple the Stokes equations (`FDPDE_STOKES`) with advection of the compositional field (sphere vs surrounding fluid),
