@@ -2,7 +2,7 @@
 
 Let's build the first FD-PDE model. The Poisson equation is among the most important equations in mathematical physics. It can be written as
 
-$$\nabla^2\phi = f. \\ \tag{1}$$ 
+$$\nabla^2\phi = f. \tag{1}$$ 
 
 Here, $\phi$ is an unknown function of space, $f$ is a known function of space, and $\nabla^2$ is the Laplace operator, or Laplacian. In one dimension, the Poisson equation is
 
@@ -87,11 +87,11 @@ Inspect the new output; in particular, in the section **Memory usage**, the colu
 ## Exercise 3
 In this exercise, we will run a convergence test using python. The L1-norm of a vector is defined as 
 
-$$||\textbf{q}||_1 = \sum_{i=0}^{N-1}q_i,\tag{7}$$
+$$L_1 = ||\textbf{q}||_1 = \sum_{i=0}^{N-1}q_i,\tag{7}$$
 
 where $q_i = (\phi_i-\phi_i^{an})\Delta x$, $\phi_i$ are the components of the discrete solution vector, and $\phi_i^{an}$ are the components of the analytical solution evaluated at the same discrete points. The L2-norm of a vector is defined as 
 
-$$||\textbf{q}||_2 = \left(\sum_{i=0}^{N-1}q_i^2\right)^{1/2}.\tag{8}$$
+$$L_2 = ||\textbf{q}||_2 = \left(\sum_{i=0}^{N-1}q_i^2\right)^{1/2}.\tag{8}$$
 
 We can use these norms to generate error measurements and verify the code. The absolute error of the numerical solution of the same problem is
 
