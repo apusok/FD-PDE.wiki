@@ -1,0 +1,708 @@
+%PDF-1.5%‚„œ”
+1 0 obj<</Metadata 2 0 R/Pages 3 0 R/Type/Catalog>>endobj2 0 obj<</Length 49515/Subtype/XML/Type/Metadata>>stream
+<?xpacket begin="Ôªø" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.3-c011 66.145661, 2012/02/06-14:56:27        ">
+   <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+      <rdf:Description rdf:about=""
+            xmlns:dc="http://purl.org/dc/elements/1.1/">
+         <dc:format>application/pdf</dc:format>
+         <dc:title>
+            <rdf:Alt>
+               <rdf:li xml:lang="x-default">stencil_stokesdarcy</rdf:li>
+            </rdf:Alt>
+         </dc:title>
+      </rdf:Description>
+      <rdf:Description rdf:about=""
+            xmlns:xmp="http://ns.adobe.com/xap/1.0/"
+            xmlns:xmpGImg="http://ns.adobe.com/xap/1.0/g/img/">
+         <xmp:MetadataDate>2020-02-24T12:36:22Z</xmp:MetadataDate>
+         <xmp:ModifyDate>2020-02-24T12:36:22Z</xmp:ModifyDate>
+         <xmp:CreateDate>2020-02-24T12:36:22Z</xmp:CreateDate>
+         <xmp:CreatorTool>Adobe Illustrator CS6 (Macintosh)</xmp:CreatorTool>
+         <xmp:Thumbnails>
+            <rdf:Alt>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpGImg:width>256</xmpGImg:width>
+                  <xmpGImg:height>92</xmpGImg:height>
+                  <xmpGImg:format>JPEG</xmpGImg:format>
+                  <xmpGImg:image>/9j/4AAQSkZJRgABAgEASABIAAD/7QAsUGhvdG9zaG9wIDMuMAA4QklNA+0AAAAAABAASAAAAAEA&#xA;AQBIAAAAAQAB/+4ADkFkb2JlAGTAAAAAAf/bAIQABgQEBAUEBgUFBgkGBQYJCwgGBggLDAoKCwoK&#xA;DBAMDAwMDAwQDA4PEA8ODBMTFBQTExwbGxscHx8fHx8fHx8fHwEHBwcNDA0YEBAYGhURFRofHx8f&#xA;Hx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8f/8AAEQgAXAEAAwER&#xA;AAIRAQMRAf/EAaIAAAAHAQEBAQEAAAAAAAAAAAQFAwIGAQAHCAkKCwEAAgIDAQEBAQEAAAAAAAAA&#xA;AQACAwQFBgcICQoLEAACAQMDAgQCBgcDBAIGAnMBAgMRBAAFIRIxQVEGE2EicYEUMpGhBxWxQiPB&#xA;UtHhMxZi8CRygvElQzRTkqKyY3PCNUQnk6OzNhdUZHTD0uIIJoMJChgZhJRFRqS0VtNVKBry4/PE&#xA;1OT0ZXWFlaW1xdXl9WZ2hpamtsbW5vY3R1dnd4eXp7fH1+f3OEhYaHiImKi4yNjo+Ck5SVlpeYmZ&#xA;qbnJ2en5KjpKWmp6ipqqusra6voRAAICAQIDBQUEBQYECAMDbQEAAhEDBCESMUEFURNhIgZxgZEy&#xA;obHwFMHR4SNCFVJicvEzJDRDghaSUyWiY7LCB3PSNeJEgxdUkwgJChgZJjZFGidkdFU38qOzwygp&#xA;0+PzhJSktMTU5PRldYWVpbXF1eX1RlZmdoaWprbG1ub2R1dnd4eXp7fH1+f3OEhYaHiImKi4yNjo&#xA;+DlJWWl5iZmpucnZ6fkqOkpaanqKmqq6ytrq+v/aAAwDAQACEQMRAD8A9U4q7FXn35yWv5k3ehLa&#xA;+SGukmnhuo52sJLOG5EzRgW1ZbxkCQ8uXqNEwlB48T1xVi+qW/8AzkXHdahNZ3VxLbyzXAtLeNNF&#xA;YxQtNfeiYvV9CpWOGy3lkanquSrleIVQqSfn9pFizOLn4Drd3f6jql7oz2MCPbzy6eoKxxz8Y5TF&#xA;yYlEWjjh6fDiq9D/ACn1zU9c8lQanqFzLeSTXd+lvdXH1T1ZLaG9mit2c2IFqx9JF+OL4G+0pINc&#xA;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&#xA;p+adhf6CdQ0GKG11TUntb+2XT9RP1W2bVFsLU/X2ZbdppkYuisihhRvh5opbK0Hs+Fi7FXYq7FXY&#xA;q7FXYq7FXYq7FXYq7FXYq7FXYq7FXYq7FXYq7FWKeaZ/KFjqVt+lNHgvLq/YBrhreKRqLRAWZxya&#xA;mwp4ZMZZAUCU2nWqahpnl3y/e6lNGIdM0i1lupY4VA4w28ZkYIg4jZV2GRJJ3KHlmgfn9Pb+Q9P1&#xA;vzlo09jrTanNpOrWEULWvoSC2e9hkVLyQcUaBoatLIgHIvUItcjaaS/SP+cpbHWdPiudM8s3MskW&#xA;majqmqK9zCscC6dB6nBHQSNJ6kvGM8kR1UiTgVIq2tPR/wAsfzBt/PXlx9XitDZSwXMlncQeoJoy&#xA;8YVw8MwWP1InjkRlbgta9MQVIpluFDsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirs&#xA;VdirsVdirsVdirsVdiqHuv0f6kH1r0fU5f6N6vHlz/yOXf5YqiMVQt5+i/rFj9d9D6z67foz1uHP&#xA;6x6EvL0OW/qfV/Vrx34cu1cVRWKoLSv0N6M/6J+rej9Zn+s/VPT4/WvVb6zz9Pb1fV5epX4uVa74&#xA;qjcVdirsVdirsVdirsVf/9k=</xmpGImg:image>
+               </rdf:li>
+            </rdf:Alt>
+         </xmp:Thumbnails>
+      </rdf:Description>
+      <rdf:Description rdf:about=""
+            xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"
+            xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#"
+            xmlns:stEvt="http://ns.adobe.com/xap/1.0/sType/ResourceEvent#">
+         <xmpMM:InstanceID>uuid:47998015-a2bc-c24a-80fb-31022dc7413c</xmpMM:InstanceID>
+         <xmpMM:DocumentID>xmp.did:F97F11740720681183D18AEF43377667</xmpMM:DocumentID>
+         <xmpMM:OriginalDocumentID>uuid:5D20892493BFDB11914A8590D31508C8</xmpMM:OriginalDocumentID>
+         <xmpMM:RenditionClass>proof:pdf</xmpMM:RenditionClass>
+         <xmpMM:DerivedFrom rdf:parseType="Resource">
+            <stRef:instanceID>uuid:44f7a75b-f5ab-c34a-8dc4-6aa73448b0f8</stRef:instanceID>
+            <stRef:documentID>xmp.did:0180117407206811822A8EAFFA6FD8F4</stRef:documentID>
+            <stRef:originalDocumentID>uuid:5D20892493BFDB11914A8590D31508C8</stRef:originalDocumentID>
+            <stRef:renditionClass>proof:pdf</stRef:renditionClass>
+         </xmpMM:DerivedFrom>
+         <xmpMM:History>
+            <rdf:Seq>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>saved</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:0180117407206811822A8EAFFA6FD8F4</stEvt:instanceID>
+                  <stEvt:when>2015-07-23T15:33:51+02:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe Illustrator CS6 (Macintosh)</stEvt:softwareAgent>
+                  <stEvt:changed>/</stEvt:changed>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>saved</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:F97F11740720681183D18AEF43377667</stEvt:instanceID>
+                  <stEvt:when>2020-02-24T12:36:18Z</stEvt:when>
+                  <stEvt:softwareAgent>Adobe Illustrator CS6 (Macintosh)</stEvt:softwareAgent>
+                  <stEvt:changed>/</stEvt:changed>
+               </rdf:li>
+            </rdf:Seq>
+         </xmpMM:History>
+      </rdf:Description>
+      <rdf:Description rdf:about=""
+            xmlns:illustrator="http://ns.adobe.com/illustrator/1.0/">
+         <illustrator:StartupProfile>Print</illustrator:StartupProfile>
+      </rdf:Description>
+      <rdf:Description rdf:about=""
+            xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"
+            xmlns:stDim="http://ns.adobe.com/xap/1.0/sType/Dimensions#"
+            xmlns:stFnt="http://ns.adobe.com/xap/1.0/sType/Font#"
+            xmlns:xmpG="http://ns.adobe.com/xap/1.0/g/">
+         <xmpTPg:HasVisibleOverprint>False</xmpTPg:HasVisibleOverprint>
+         <xmpTPg:HasVisibleTransparency>False</xmpTPg:HasVisibleTransparency>
+         <xmpTPg:NPages>1</xmpTPg:NPages>
+         <xmpTPg:MaxPageSize rdf:parseType="Resource">
+            <stDim:w>470.000000</stDim:w>
+            <stDim:h>165.000000</stDim:h>
+            <stDim:unit>Points</stDim:unit>
+         </xmpTPg:MaxPageSize>
+         <xmpTPg:Fonts>
+            <rdf:Bag>
+               <rdf:li rdf:parseType="Resource">
+                  <stFnt:fontName>MyriadPro-Regular</stFnt:fontName>
+                  <stFnt:fontFamily>Myriad Pro</stFnt:fontFamily>
+                  <stFnt:fontFace>Regular</stFnt:fontFace>
+                  <stFnt:fontType>Open Type</stFnt:fontType>
+                  <stFnt:versionString>Version 2.102;PS 2.000;hotconv 1.0.67;makeotf.lib2.5.33168</stFnt:versionString>
+                  <stFnt:composite>False</stFnt:composite>
+                  <stFnt:fontFileName>MyriadPro-Regular.otf</stFnt:fontFileName>
+               </rdf:li>
+            </rdf:Bag>
+         </xmpTPg:Fonts>
+         <xmpTPg:PlateNames>
+            <rdf:Seq>
+               <rdf:li>Cyan</rdf:li>
+               <rdf:li>Magenta</rdf:li>
+               <rdf:li>Yellow</rdf:li>
+               <rdf:li>Black</rdf:li>
+            </rdf:Seq>
+         </xmpTPg:PlateNames>
+         <xmpTPg:SwatchGroups>
+            <rdf:Seq>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpG:groupName>Default Swatch Group</xmpG:groupName>
+                  <xmpG:groupType>0</xmpG:groupType>
+                  <xmpG:Colorants>
+                     <rdf:Seq>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>White</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>Black</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>100.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>CMYK Red</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>100.000000</xmpG:magenta>
+                           <xmpG:yellow>100.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>CMYK Yellow</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>100.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>CMYK Green</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>100.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>100.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>CMYK Cyan</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>100.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>CMYK Blue</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>100.000000</xmpG:cyan>
+                           <xmpG:magenta>100.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>CMYK Magenta</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>100.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=15 M=100 Y=90 K=10</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>14.999998</xmpG:cyan>
+                           <xmpG:magenta>100.000000</xmpG:magenta>
+                           <xmpG:yellow>90.000000</xmpG:yellow>
+                           <xmpG:black>10.000002</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=90 Y=85 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>90.000000</xmpG:magenta>
+                           <xmpG:yellow>85.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=80 Y=95 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>80.000000</xmpG:magenta>
+                           <xmpG:yellow>95.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=50 Y=100 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>50.000000</xmpG:magenta>
+                           <xmpG:yellow>100.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=35 Y=85 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>35.000004</xmpG:magenta>
+                           <xmpG:yellow>85.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=5 M=0 Y=90 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>5.000001</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>90.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=20 M=0 Y=100 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>19.999998</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>100.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=50 M=0 Y=100 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>50.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>100.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=75 M=0 Y=100 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>75.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>100.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=85 M=10 Y=100 K=10</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>85.000000</xmpG:cyan>
+                           <xmpG:magenta>10.000002</xmpG:magenta>
+                           <xmpG:yellow>100.000000</xmpG:yellow>
+                           <xmpG:black>10.000002</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=90 M=30 Y=95 K=30</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>90.000000</xmpG:cyan>
+                           <xmpG:magenta>30.000002</xmpG:magenta>
+                           <xmpG:yellow>95.000000</xmpG:yellow>
+                           <xmpG:black>30.000002</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=75 M=0 Y=75 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>75.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>75.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=80 M=10 Y=45 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>80.000000</xmpG:cyan>
+                           <xmpG:magenta>10.000002</xmpG:magenta>
+                           <xmpG:yellow>45.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=70 M=15 Y=0 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>70.000000</xmpG:cyan>
+                           <xmpG:magenta>14.999998</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=85 M=50 Y=0 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>85.000000</xmpG:cyan>
+                           <xmpG:magenta>50.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=100 M=95 Y=5 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>100.000000</xmpG:cyan>
+                           <xmpG:magenta>95.000000</xmpG:magenta>
+                           <xmpG:yellow>5.000001</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=100 M=100 Y=25 K=25</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>100.000000</xmpG:cyan>
+                           <xmpG:magenta>100.000000</xmpG:magenta>
+                           <xmpG:yellow>25.000000</xmpG:yellow>
+                           <xmpG:black>25.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=75 M=100 Y=0 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>75.000000</xmpG:cyan>
+                           <xmpG:magenta>100.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=50 M=100 Y=0 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>50.000000</xmpG:cyan>
+                           <xmpG:magenta>100.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=35 M=100 Y=35 K=10</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>35.000004</xmpG:cyan>
+                           <xmpG:magenta>100.000000</xmpG:magenta>
+                           <xmpG:yellow>35.000004</xmpG:yellow>
+                           <xmpG:black>10.000002</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=10 M=100 Y=50 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>10.000002</xmpG:cyan>
+                           <xmpG:magenta>100.000000</xmpG:magenta>
+                           <xmpG:yellow>50.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=95 Y=20 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>95.000000</xmpG:magenta>
+                           <xmpG:yellow>19.999998</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=25 M=25 Y=40 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>25.000000</xmpG:cyan>
+                           <xmpG:magenta>25.000000</xmpG:magenta>
+                           <xmpG:yellow>39.999996</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=40 M=45 Y=50 K=5</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>39.999996</xmpG:cyan>
+                           <xmpG:magenta>45.000000</xmpG:magenta>
+                           <xmpG:yellow>50.000000</xmpG:yellow>
+                           <xmpG:black>5.000001</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=50 M=50 Y=60 K=25</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>50.000000</xmpG:cyan>
+                           <xmpG:magenta>50.000000</xmpG:magenta>
+                           <xmpG:yellow>60.000004</xmpG:yellow>
+                           <xmpG:black>25.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=55 M=60 Y=65 K=40</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>55.000000</xmpG:cyan>
+                           <xmpG:magenta>60.000004</xmpG:magenta>
+                           <xmpG:yellow>65.000000</xmpG:yellow>
+                           <xmpG:black>39.999996</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=25 M=40 Y=65 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>25.000000</xmpG:cyan>
+                           <xmpG:magenta>39.999996</xmpG:magenta>
+                           <xmpG:yellow>65.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=30 M=50 Y=75 K=10</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>30.000002</xmpG:cyan>
+                           <xmpG:magenta>50.000000</xmpG:magenta>
+                           <xmpG:yellow>75.000000</xmpG:yellow>
+                           <xmpG:black>10.000002</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=35 M=60 Y=80 K=25</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>35.000004</xmpG:cyan>
+                           <xmpG:magenta>60.000004</xmpG:magenta>
+                           <xmpG:yellow>80.000000</xmpG:yellow>
+                           <xmpG:black>25.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=40 M=65 Y=90 K=35</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>39.999996</xmpG:cyan>
+                           <xmpG:magenta>65.000000</xmpG:magenta>
+                           <xmpG:yellow>90.000000</xmpG:yellow>
+                           <xmpG:black>35.000004</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=40 M=70 Y=100 K=50</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>39.999996</xmpG:cyan>
+                           <xmpG:magenta>70.000000</xmpG:magenta>
+                           <xmpG:yellow>100.000000</xmpG:yellow>
+                           <xmpG:black>50.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=50 M=70 Y=80 K=70</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>50.000000</xmpG:cyan>
+                           <xmpG:magenta>70.000000</xmpG:magenta>
+                           <xmpG:yellow>80.000000</xmpG:yellow>
+                           <xmpG:black>70.000000</xmpG:black>
+                        </rdf:li>
+                     </rdf:Seq>
+                  </xmpG:Colorants>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpG:groupName>Grays</xmpG:groupName>
+                  <xmpG:groupType>1</xmpG:groupType>
+                  <xmpG:Colorants>
+                     <rdf:Seq>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=0 Y=0 K=100</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>100.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=0 Y=0 K=90</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>89.999405</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=0 Y=0 K=80</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>79.998795</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=0 Y=0 K=70</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>69.999702</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=0 Y=0 K=60</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>59.999104</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=0 Y=0 K=50</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>50.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=0 Y=0 K=40</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>39.999401</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=0 Y=0 K=30</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>29.998802</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=0 Y=0 K=20</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>19.999701</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=0 Y=0 K=10</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>9.999103</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=0 Y=0 K=5</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>0.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>4.998803</xmpG:black>
+                        </rdf:li>
+                     </rdf:Seq>
+                  </xmpG:Colorants>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpG:groupName>Brights</xmpG:groupName>
+                  <xmpG:groupType>1</xmpG:groupType>
+                  <xmpG:Colorants>
+                     <rdf:Seq>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=100 Y=100 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>100.000000</xmpG:magenta>
+                           <xmpG:yellow>100.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=75 Y=100 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>75.000000</xmpG:magenta>
+                           <xmpG:yellow>100.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=0 M=10 Y=95 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>0.000000</xmpG:cyan>
+                           <xmpG:magenta>10.000002</xmpG:magenta>
+                           <xmpG:yellow>95.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=85 M=10 Y=100 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>85.000000</xmpG:cyan>
+                           <xmpG:magenta>10.000002</xmpG:magenta>
+                           <xmpG:yellow>100.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=100 M=90 Y=0 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>100.000000</xmpG:cyan>
+                           <xmpG:magenta>90.000000</xmpG:magenta>
+                           <xmpG:yellow>0.000000</xmpG:yellow>
+                           <xmpG:black>0.000000</xmpG:black>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>C=60 M=90 Y=0 K=0</xmpG:swatchName>
+                           <xmpG:mode>CMYK</xmpG:mode>
+                           <xmpG:type>PROCESS</xmpG:type>
+                           <xmpG:cyan>60.000004</xmpG:cyan>
+                           <xmpG:magenta>90.000000</xmpG:magenta>
+                           <xmpG:yellow>0.003099</xmpG:yellow>
+                           <xmpG:black>0.003099</xmpG:black>
+                        </rdf:li>
+                     </rdf:Seq>
+                  </xmpG:Colorants>
+               </rdf:li>
+            </rdf:Seq>
+         </xmpTPg:SwatchGroups>
+      </rdf:Description>
+      <rdf:Description rdf:about=""
+            xmlns:pdf="http://ns.adobe.com/pdf/1.3/">
+         <pdf:Producer>Adobe PDF library 10.01</pdf:Producer>
+      </rdf:Description>
+   </rdf:RDF>
+</x:xmpmeta>
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                           
+<?xpacket end="w"?>endstreamendobj3 0 obj<</Count 1/Kids[5 0 R]/Type/Pages>>endobj5 0 obj<</ArtBox[15.3936 5.25293 455.921 159.938]/BleedBox[0.0 0.0 470.0 165.0]/Contents 6 0 R/MediaBox[0.0 0.0 470.0 165.0]/Parent 3 0 R/Resources<</ColorSpace<</CS0 7 0 R>>/ExtGState<</GS0 8 0 R>>/Font<</T1_0 9 0 R>>/ProcSet[/PDF/Text]/Properties<</MC0 10 0 R/MC1 11 0 R/MC2 12 0 R>>>>/TrimBox[0.0 0.0 470.0 165.0]/Type/Page>>endobj6 0 obj<</Filter/FlateDecode/Length 1272>>stream
+Hâ‘W€n7}ﬂØ‡£TÔó«J2
+‘q—¿jÛPÖ!ÀIÎZFÏ N¸ı=CÆ$ÓE≤„∆âÇ8⁄]r.gf»√·¯’˘ßÂ-üLõÃ¶¨::¡œx3*Û®`ÙO≤„JpÀÓ!Ò”©`oÔ™˜ÃS2Úh¢gR+núàlqù‘Ëw$Ö`ˇVß’ÎÖé<	˜à?€AW°·c“Yf<ô¡ÀÌ≤z√V’xäw∞√Ó´¬¨W‹õhYP‹iö0∏≥é⁄h6Zˇ-™ë¡ÑOün#Â†Ö)«dûÃ2I#Èd+öú¶ë‰/ÅYsGE8LÔR&eÁ™ Êb&µ„>˙¢éeS4,W2‡3UìÌ>¢9µùëñIZÔR&÷>ia*öYy9Á¢Ü–\pk⁄sΩ˛“±~Ge\ÇKKyƒŸ®™¥‹jÂ˚ñŸ"'Ÿ8y2¯Jæ3∞<QcH¿≤˚uî-∑«/Ó∂øñŒ¢6Ú1gæÈÃlú˘=1æ∏õF€‹]&‘qî¬ë‹˚Á‘µFG!ÇmcÏ!nïT‰sút5Z^rl»Hky¨∂;<r$=p¢∞ëBN∂?⁄Å¶”ê›H€Ãã0ôø≥‘FØ÷Õ6ÈC‘Ç[ŒﬁB=ÆTªÜ∑ΩT(›≥>	ﬂg•Û`¡uàd]‹©ÌÂA£€πÚ¢∂;ﬁA`+…æŸÉ))πQ≥ y¥hJú
+|ÍËa4!‡ÁkzÑı|ÜÌ∞OçD∞f£Z&Ëı;Õ@?´5lnLfá˘S‘
+€$ßÊ{zJÕ˜ÈÙó
+—‚†kpÊwTÆŒŒ;ÖöõDaÂu~Wo:|xBZºÈΩTl˚ÑŒı‚[√{¥!U—°éËî‰ ¢?˙íÌZß%ÌπkºÇ≤ìÎª`i!si¶±a◊]@}∆]¿≤æ÷◊YF˚∫öÃ€;f<óÇ˘e	µ¢é⁄|jü
+É=7øÆøÁˇTGÛÍ=åJgôÒÑ/∑ÀÍ[LŸ)ojœ§ì‘Ñ2Ô¿/ƒ—0#HyR)Li[Oô∆‘6]DP§Ø–Àoî˙ıîTñt≥Â\ézò∏3(Sîø§0GÇ°Ÿ|¡Íó{ñ6&]~Ê3H=<9eïÅŒ†BNs´\‹≈∞{	÷=è`›Ç˝á∆wR/È’ãì1 q{qnW‡ZH)Æö∞ˇ⁄§‹K‹E	ºˆ[˜ÇÌ[”·"-k}ä^ïõX§≠I€rªù≠»j"8¿§Õ|q}˜·¸-mU"E¢ÛãÍå/Ünp≥<⁄ˇúˇ\Örˆ∑’’p$˝`u3ÙÉ˚’]í•#D:ïe¶C)≥∑¯{πj≤dãa˜ §¥C∫É)#@1¡éLÉ≤¢éñ9	/Ó≥¡≈Õ%g√ílAYé"va)˝c” ∂bH@◊†Ï1—ÌÅ“3Ÿ∞hp*9•˚ ™≥a”û—XH¬ÑÜl≤6ä‹ã‘∑XDKâò|lG◊/Äá¨
+Hèd"r¡<•ÙLµL¢ó’πËöÏ…Öë√økö‘MìËGπ”hK∫&;…ÿ0
+›^p˘ù<¥¢‹ID] Ïâ•DAÖÙLµLÏúÇ]ãΩAn≠‘Mã˙°4™ÈCü…A;Ü-eÎ3µµ@qÄk•})±	∏.í#ê¿Bî’'Ô—…îU„WÁüñ∑l|2Ul2√@˝OÄ ´zÎÂendstreamendobj10 0 obj<</Color[20224 32768 65535]/Dimmed false/Editable true/Preview true/Printed true/Title(cube)/Visible true>>endobj11 0 obj<</Color[65535 20224 20224]/Dimmed false/Editable true/Preview true/Printed true/Title(Layer 2)/Visible true>>endobj12 0 obj<</Color[20224 65535 20224]/Dimmed false/Editable true/Preview true/Printed true/Title(Layer 3)/Visible true>>endobj9 0 obj<</BaseFont/PLBEKS+MyriadPro-Regular/Encoding 13 0 R/FirstChar 30/FontDescriptor 14 0 R/LastChar 122/Subtype/Type1/Type/Font/Widths[815 583 212 0 0 0 0 0 0 0 284 284 0 0 207 0 0 0 513 513 513 513 0 0 0 0 0 0 0 0 0 0 0 0 0 612 542 580 666 0 0 0 0 0 0 0 0 0 0 0 532 0 0 0 0 647 558 0 0 0 0 0 0 0 0 0 0 482 0 448 564 501 292 559 0 234 0 469 0 834 555 549 0 0 0 396 331 0 0 736 463 0 428]>>endobj13 0 obj<</BaseEncoding/WinAnsiEncoding/Differences[30/f_f_i/f_f]/Type/Encoding>>endobj14 0 obj<</Ascent 952/CapHeight 674/CharSet(/f_f_i/f_f/space/parenleft/parenright/comma/zero/one/two/three/A/B/C/D/P/U/V/a/c/d/e/f/g/i/k/m/n/o/s/t/w/x/z)/Descent -250/Flags 32/FontBBox[-157 -250 1126 952]/FontFamily(Myriad Pro)/FontFile3 15 0 R/FontName/PLBEKS+MyriadPro-Regular/FontStretch/Normal/FontWeight 400/ItalicAngle 0/StemV 88/Type/FontDescriptor/XHeight 484>>endobj15 0 obj<</Filter/FlateDecode/Length 2956/Subtype/Type1C>>stream
+Hâ|TiPTW~èÊΩÜàùí«cHø^°‹ÿq%n(õàAƒe\Z∫Öl†AÇ“$≤5XN\ 7T– 
+à0‡
+Ç¨∂¬(°AB£Sfr^R5Úg~M›™S˜úsœwøÛù∫«åç0«øÙ_ÎÂ¥`”aµJÆT«,˙Fñ%WO'9ﬁÁ≠åy÷åFN(Ô”ßO˛t}Œ„söæ4√Ã1c'MÔÏ=∞W%òu1±JXxºÃiŸ2ÁÖ”÷u∆z,î9;::ŒXWŸEÃ~•,Ëp\ºÚ`úÃ':4F£ñ«+ãek¢¢d3q2µ2N©÷Lˇ‰&S≈…î™¯p•Z&ía*°^≠T»‚’rÖÚ†\)ãôŒ¸è{‡ˇ\%SEÀ,Yp¥j⁄äÇq2y¥bâÄ3sKhLBtºZ•å[ºdC–÷√±JŸRôBy √paa¶86√Êà0ÊÑaÓ8∂√÷cæÊèaFÿV€écª0¸éŸZcõ∞@,´ƒzpk|ç}g¥Ã®¬Ë£»WtV§7ñß? úàt‚	πçÃ!üà=≈‚kìΩ&≠¶_ön1Ì˚Ã/3ßÅüh¿;ØAîcÃgNNeíêá”»˛N¿8âd®âÜigÍÑxä‹3≥O$¯$ﬂHOÔ–¥'A54{Ú!ﬁˆB!ìæ¥øá7≤»F;LPH'≤h] vëÎﬂoÿ ü&∞‘øcˇ, ;ΩhÕ¶€Ü:ÄÇÌRÿ·~ÉÏFÚπ˝}dÅ6Jë˜Vdπﬁ^8_è>^Œ¢~dJ_©´QÈêCöïvm¨,!–DrR€…ów‚7G†xDÖì4≤ZÑÃP4á"u√hPÃ	Ç–U A÷\∆FzÏ∂rEÀ˜Ÿ8≠y´¿Î·/}ú‰‰9ˇl0'—¥C‘è†µödWìT≤˘˙¨7-ÑéîúÃ—Ûßı8#"~ü•’Íƒç˜∞+√òI«ﬂ"ŸjøÂˆ &‚‚’˙´OòâÎ>\∂√j¥9o∂
+§{‡ávPÙòÉa‘gåøSNkÆ∑≈Îp˚8Ê€º¢à”â©?ïU=ÍêˆoÈE^>jµä-ı#JÆ4î62ÂªC<óG¯q;}ÍIj|hP·òÀÁÜØC∞Âbëöì ~N·ù–›'Ùtëo°˙¯ïN?G·Ñ0Â‰Iw¬ÜDáˇp'^ì›Nw“ÌBP„gnü∫}≤ DGûTú-‹€é∂YIn•wBA;ƒuò˜ aƒ˚gÍ∑^}¨ÏÓ±fåzK™Î∏äÚ“ö«“˜´õ¸äXÅ;ﬂs©˙—3iì¶*¸[!*te6ßØ‰Åt^Ai^3“µ“7x◊n%Èc¸ú§~{”Ø\‚∞4¬)JùõóÃI˙“Ù¸]=~ÛgiåN÷nc–“ÖˇÅe‡ı€p~Xó˙m9wÆá8ø≠ÿÉAJd+¨0tlë|3ÿVTt]P¡#ΩõØÓ¬{¸¨1ë@:£¶1Û)˘X—⁄ µ>≠xFR¿√ˇµ˘˚ –πÕa6¯ßøç3¯—«K+Úkmá\≤9‰kgãTëπ˘	¨§L–ˆl7îMC∫A‘kiÄR2£‰Bˆ%fËÂ≈˙ª\≈ç‚{-“ÊÑ˙◊Ÿõ°˛%nå◊÷Ùø…9É?ù_XñW…ºm›ÁºÿoªMtúÓxí@tû∂áˇîàøÅ#¢óìÓÙ‘\1R~\	,ÿ>°,oÌ2e+F~>Ûùº€`À€ä%r^o–L∫'öÁÛ˜©X–[B∫0⁄≈$"—0A˝x–%∆=iïIy∏_==fCVãHà∆.—hüEh ß$œÃoåÄ|àJ·óY¶óg›æ#ºXÒDÿd∞%˘P([≤Ö8_QWPÀ¸zj](ó&Fõsm˝ê©î™˜jÿÆ´±¢Ú2õGR)'à£‡ASıﬂe•e~«Ó?ÍœÏQ^~Ù‡gﬂfqí≠i›<÷çWéä¯˘Øh≠:‚Ëf¡∫.0˛–<¢{Â⁄‘s\I'q:n˜ô9Ö0‰ÄÏﬂÿÉ›≥ù.Â$-⁄ÖÜ˜ÏÇ»DÛ Q(°Í˘˘ì;it'K|+a«ç5˙læ=rÀÂ–¸◊ˆ`⁄ˇ‰ˆ˝À¨N‡ñÔAÙìôÂŸı’R~PÏ2ïO…NÕLe©züoÉÅÃ¬]Ô~øˇ”X˚Ω›Ag∏<mnäV*…JÎÑï≠`€äWæÇSC"~?hË‹t≈“Q9p»ÕuCbdáÏF¿°Ø©®‡õ“JâPj˝óØÎaVó€J∑ú∏58 ¸z¡5(õì†0·£qÎÄÂ=¯†A´,y70Ì@¶óƒ/˛—˛ÚbqF˙ˆt'q"9ˆD≥Ô—»nø"e”Fi¸FÔŒ)7±‰!RvÅMLvigD∏h†x'>â¶&é≠%≤»*ÕÓ·=àdã—R$˛
+Ã^6ﬁ¨ΩÃÈÇI$Ò˘´”Ê≈%ëlÇ7qËV€ë«LKgAMWwÁ|'à§P!¶ûËnÈn∞éËùíïúë¬%ÌTıø·®	0nÓy’V-ﬂ^ƒÊßÊMëJ–y°°§ƒn˛páj‹,˘$ó©$·´ôÙ†#„„¢ûèªv„¸Ö´Ÿ‹5ÕÖV¢ö©ÅÏD\/à‡*å–ıèù%k`J!~'ë
+*a3Ï"Êí»≠8íú¨IM˛"ãî¿+°v≈s°y˝0Ü®aj@o9µd°Æ¯∂¶†™Ê”Q‰…°Ía¯/èÂ”ƒ∆Ò4Õ›©∞f·¨´Ωy∑Ö≈,n.ôÛÃ.Y@il°·ÖÉµ‹@†î"ë?´¬*¨ï∂◊Öä∫
+
+ÃnqÀ–k™I„T.,íÃÑ,œë/v'€^=…Ô≈Û˝æxæüÔoävx;›Ù˜û#ìT<úˇ.ÉBœ‡:Èi„ŸEeçßÕtM}mu}Öîí_™FèPOã*ò6úúh]¿>¬;LÁJ
+¥™)Iˆ¿YV ª@>z∞MÄõ≤fßãûD∆¶©ﬂá>Õ`–U∆	8ê:z¯`˛…¢J∫'#-	,„ø=?ÿc‚ñò¯Ò%\õ’H˚f˙ÌzÒºõ·’»Ç∑wΩ@”~DΩ:ñ∫)r“˜Ó9ö¯{)Ú|ïQΩ—ï7‹~⁄ß ˝ÍöÑÌ6DÏÓ”˚∆ÒΩWôú†ô’]ûä\„˝tﬂØò∑¬ÿSH•Êdg|6vb±úâVTkM_ñeäx+u≠ÆÈ>¿åb˘ôrY\Q£M∫√ø!ë◊m`È ﬁÔlcT8ÙÕ”√⁄ÏumUTa]¯.=ê2ÉRÄ!T–‡xw˛îÍÜ_À'GxÈ$aÁz-ñ¿†#g}SûI˜¥‘,Óºû>˝Cƒi8Ïk±L‘ ÂŸ>o.‹ﬁÜ€'nYßu–¢˘OGÓ8w‹.øüô¥M6¸î_kT¶óÁ£Ësï^YfjB:‰¿V§.SCæAÔ–ˆÛ∏œÏ≠[‚H°˘ó˛7Ruÿ∞4<Î-éÂæ‚Ã“J.T?`eÆjT:«<è+xqáíﬂ&ÓòC√ÁÒæÅ@0ÇrkŒ˝å≠cüÄß?Õ÷TU≥»ÇÆkT›»Ú˚≥πÒÚ@ „E0
+†»{k˙µL59œ≥z˝–>¥ïaë—OêK„]7ÉÉ¥◊¯ˆ’ﬂ¶Ÿ√ê˜ÇQå\Í∂ûrAÈã≠fS\¬;™µæL¸¢„˙Azy‘¢kAÇút)∫<:‹ÿ–G´.vœÂ∆eAÇQÊ ¶Æb}-g{hóÃˆBe˙ó+úÃdË%»ïyˇùŸÄˇ¨D>äu’≥›Jo™≥Xò“RÓXññ˚ﬂãAÜê›≠Nht¡{ÆãÓ†G•Æàs–)&9·êì†{K…õ…I3[Ñ$°3˘Ÿ*:‘ˇ0 òP÷ˇendstreamendobj8 0 obj<</AIS false/BM/Normal/CA 1.0/OP false/OPM 1/SA true/SMask/None/Type/ExtGState/ca 1.0/op false>>endobj7 0 obj[/Separation/All/DeviceCMYK<</C0[0.0 0.0 0.0 0.0]/C1[1.0 1.0 1.0 1.0]/Domain[0 1]/FunctionType 2/N 1.0/Range[0.0 1.0 0.0 1.0 0.0 1.0 0.0 1.0]>>]endobj16 0 obj<</CreationDate(D:20200224123622Z)/Creator(Adobe Illustrator CS6 \(Macintosh\))/ModDate(D:20200224123622Z)/Producer(Adobe PDF library 10.01)/Title(stencil_stokesdarcy)>>endobjxref0 170000000000 65535 f
+0000000016 00000 n
+0000000076 00000 n
+0000049668 00000 n
+0000000000 00000 f
+0000049719 00000 n
+0000050056 00000 n
+0000055798 00000 n
+0000055686 00000 n
+0000051775 00000 n
+0000051397 00000 n
+0000051521 00000 n
+0000051648 00000 n
+0000052177 00000 n
+0000052267 00000 n
+0000052645 00000 n
+0000055958 00000 n
+trailer<</Size 17/Root 1 0 R/Info 16 0 R/ID[<116CEC7521AF49D1AF70EF065A263AD8><D9CF1D605069471888D1DCEA24CD5476>]>>startxref56144%%EOF
