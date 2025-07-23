@@ -87,11 +87,11 @@ Inspect the new output; in particular, in the section **Memory usage**, the colu
 ## Exercise 3
 In this exercise, we will run a convergence test using python. The L1-norm of a vector is defined as 
 
-$$||\textbf{q}||_1 = \sum q_i,\tag{7}$$
+$$||\textbf{q}||_1 = \sum_{i=0} q_i,\tag{7}$$
 
 where $q_i = (\phi_i-\phi_i^{an})\Delta x$, $\phi_i$ are the components of the discrete solution vector, and $\phi_i^{an}$ are the components of the analytical solution evaluated at the same discrete points. The L2-norm of a vector is defined as 
 
-$$||\textbf{q}||_2 = \left(\sum_{i=0}^{N-1}q_i^2\right)^{1/2}.\tag{8}$$
+$$||\textbf{q}||_2 = \left(\sum_{i=0}^{N-1} q_i^2\right)^{1/2}.\tag{8}$$
 
 We can use these norms to generate error measurements and verify the code. The absolute error of the numerical solution of the same problem is
 
