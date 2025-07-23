@@ -2,20 +2,20 @@
 
 Let's build the first FD-PDE model. The Poisson equation is among the most important equations in mathematical physics. It can be written as
 
-$$\nabla^2\phi = f. \tag{1}$$ 
+$$\nabla^2\phi = f \tag{1}$$ 
 
 Here, $\phi$ is an unknown function of space, $f$ is a known function of space, and $\nabla^2$ is the Laplace operator, or Laplacian. In one dimension, the Poisson equation is
 
-$$\frac{\displaystyle \partial^2 \phi}{\displaystyle \partial x^2} = f(x).\tag{2}$$
+$$\frac{\displaystyle \partial^2 \phi}{\displaystyle \partial x^2} = f(x)\tag{2}$$
 
 For various $f(x)$, we can integrate the equation twice, apply boundary conditions and obtain *analytical* solutions. We can also obtain *numerical* solutions; for example, by writing the discrete version of the first derivative of $\phi$ using finite differences as
 
 $$\frac{\displaystyle \partial \phi}{\displaystyle \partial x}\approx
-\frac{\phi_{i+1}^n-\phi_i^n}{\Delta x},\tag{3}$$
+\frac{\phi_{i+1}^n-\phi_i^n}{\Delta x}\tag{3}$$
 
 and the second derivative as
 
-$$\frac{\displaystyle \partial^2 \phi}{\displaystyle \partial x^2}= \frac{\displaystyle \phi_{i+1}^n-2\phi_i^n+\phi_{i-1}^n}{\displaystyle \Delta x^2} = f_i,\tag{4}$$
+$$\frac{\displaystyle \partial^2 \phi}{\displaystyle \partial x^2}= \frac{\displaystyle \phi_{i+1}^n-2\phi_i^n+\phi_{i-1}^n}{\displaystyle \Delta x^2} = f_i\tag{4}$$
 
 where $\phi_i$ is a discrete value of $\phi$ at $x_i$ location on the grid. The spacing between $x_i$ and $x_{i+1}$ is $\Delta x$.
 
@@ -28,11 +28,11 @@ $f(x) = \cos(\pi x)$.
 ## Numerical solution using FD-PDE
 Our Poisson equation becomes
 
-$$\frac{\displaystyle \partial^2 \phi}{\displaystyle \partial x^2} = \cos(\pi x),\tag{5}$$
+$$\frac{\displaystyle \partial^2 \phi}{\displaystyle \partial x^2} = \cos(\pi x)\tag{5}$$
 
 and to solve it we can use the [`FDPDE_ADVDIFF`](./fdpde_advdiff) object for general advection-diffusion conservation laws, which has the form
 
-$${\color{red}{A}}\left(\frac{\partial Q}{\partial t} + \nabla\cdot({\color{red}{\textbf{u}}}Q)\right) - \nabla\cdot\left({\color{red}{B}}\nabla Q\right) +{\color{red}{C}} = 0, \tag{6}$$
+$${\color{red}{A}}\left(\frac{\partial Q}{\partial t} + \nabla\cdot({\color{red}{\textbf{u}}}Q)\right) - \nabla\cdot\left({\color{red}{B}}\nabla Q\right) +{\color{red}{C}} = 0 \tag{6}$$
 
 where $Q$ is the unknown (i.e., $\phi$), while the coefficients $A$, $B$, $C$, $\textbf{u}$ (velocity) will need to be defined. 
 
@@ -87,15 +87,15 @@ Inspect the new output; in particular, in the section **Memory usage**, the colu
 ## Exercise 3
 In this exercise, we will run a convergence test using python. The L1-norm of a vector is defined as 
 
-$$||\textbf{q}||_1 = \sum _{i=0}^{N-1} q_i,\tag{7}$$
+$$||\textbf{q}||_1 = \sum _{i=0}^{N-1} q_i\tag{7}$$
 
 where $q_i = (\phi_i-\phi_i^{an})\Delta x$, $\phi_i$ are the components of the discrete solution vector, and $\phi_i^{an}$ are the components of the analytical solution evaluated at the same discrete points. The L2-norm of a vector is defined as 
 
-$$||\textbf{q}||_2 = \left(\sum_{i=0}^{N-1} q_i^2\right)^{1/2}.\tag{8}$$
+$$||\textbf{q}||_2 = \left(\sum _{i=0}^{N-1} q_i^2\right)^{1/2}\tag{8}$$
 
 We can use these norms to generate error measurements and verify the code. The absolute error of the numerical solution of the same problem is
 
-$$E = \frac{||\phi-\phi^{an}||_2}{||\phi^{an}||_2}.\tag{9}$$
+$$E = \frac{||\phi-\phi^{an}||_2}{||\phi^{an}||_2}\tag{9}$$
 
 **Exercise**: Evaluate the error of your numerical solution as a function of $\Delta x$. Make a plot of $\log_{10}E$ versus $\log_{10}\Delta x$. What is the slope? How does the error scale with the grid spacing, $\Delta x$?
 
