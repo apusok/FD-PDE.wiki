@@ -2,7 +2,7 @@
 
 Let's build the first FD-PDE model. The Poisson equation is among the most important equations in mathematical physics. It can be written as
 
-$$\nabla^2\phi = f. \tag{1}$$ 
+$$\nabla^2\phi = f. \\ \tag{1}$$ 
 
 Here, $\phi$ is an unknown function of space, $f$ is a known function of space, and $\nabla^2$ is the Laplace operator, or Laplacian. In one dimension, the Poisson equation is
 
@@ -32,7 +32,7 @@ $$\frac{\displaystyle \partial^2 \phi}{\displaystyle \partial x^2} = \cos(\pi x)
 
 and to solve it we can use the [`FDPDE_ADVDIFF`](./fdpde_advdiff) object for general advection-diffusion conservation laws, which has the form
 
-$$\red{A}\left(\frac{\partial Q}{\partial t} + \nabla\cdot(\red{\textbf{u}}Q)\right) - \nabla\cdot\left(\red{B}\nabla Q\right) +\red{C} = 0, \tag{6}$$
+$${\color{red}{A}}\left(\frac{\partial Q}{\partial t} + \nabla\cdot({\color{red}{\textbf{u}}}Q)\right) - \nabla\cdot\left({\color{red}{B}}\nabla Q\right) +{\color{red}{C}} = 0, \tag{6}$$
 
 where $Q$ is the unknown (i.e., $\phi$), while the coefficients $A$, $B$, $C$, $\textbf{u}$ (velocity) will need to be defined. 
 
