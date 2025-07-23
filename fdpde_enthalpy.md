@@ -6,7 +6,7 @@ The Enthalpy Method is used for modelling the equilibrium thermodynamics of melt
 
 <img src="eqs/enthalpy.png" width="60%" />
 
-where the unknowns are $H$ - enthalpy, $T_p$ - primary temperature variable (for earth applications, $T_p$ is potential temperature), and $\bm{C}$ - bulk composition. Other variables: $T$ - secondary temperature variable, $\phi$ - porosity, and $\bm{C}_{f,s}$ are liquid and solid compositions. The variables in red are coefficients that need to be defined by the user in `FormCoefficient()`.
+where the unknowns are $H$ - enthalpy, $T_p$ - primary temperature variable (for earth applications, $T_p$ is potential temperature), and $C$ - bulk composition. Other variables: $T$ - secondary temperature variable, $\phi$ - porosity, and $C_{f,s}$ are liquid and solid compositions. The variables in red are coefficients that need to be defined by the user in `FormCoefficient()`.
 
 <!-- The FDPDE_ENTHALPY coefficients and unknowns are located on the staggered grid in the following way
 
@@ -37,7 +37,7 @@ FDPDEEnthalpyUpdateDiagnostics(fd,dm,x,&dmnew,&xnew);
 
 ### Time-stepping schemes
 The following time stepping schemes are implemented
-```c
+```
 TS_FORWARD_EULER
 TS_BACKWARD_EULER
 TS_CRANK_NICHOLSON
@@ -49,7 +49,7 @@ FDPDEEnthalpySetTimeStepSchemeType(fd,timesteptype);
 
 ### Advection schemes
 The following advection schemes are implemented
-```c
+```
 ADV_UPWIND
 ADV_UPWIND2
 ADV_UPWIND_MINMOD
