@@ -7,7 +7,7 @@ Here you can find some tutorials for hands-on exercises. We recommend you work w
 - [Tutorial 00. Hello world](./Tutorial00_hello_world)
 - [Tutorial 01. 1-D Poisson equation](./Tutorial01_poisson1d)
 - [Tutorial 02. 2-D Poisson equation using the Method of Manufactured Solutions (MMS)](./Tutorial02_poisson2d_mms)
-- [Tutorial 03. 2-D Time-dependent diffusion equation](./Tutorial03_diffusion.md)
+- [Tutorial 03. 2-D Time-dependent diffusion equation](./Tutorial03_diffusion)
 - [Tutorial 04. 2-D Stokes equation: Sinking sphere test](./Tutorial04_stokes_sink)
 
 Another form of learning (which would also be very helpful to us) is by doing a **code review** of one of the FD-PDE [tests](./tests)
