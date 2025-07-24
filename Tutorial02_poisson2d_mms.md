@@ -19,8 +19,7 @@ $$k_\text{MMS} = k_0+\sin(2\pi x)\sin(2\pi z) \tag{2}$$
 
 $$T_\text{MMS} = \cos(2\pi x)\sin(2 \pi z) \tag{3}$$
 
-$$f_\text{MMS} = \text{diff}(k_\text{MMS}*\text{diff}(T_\text{MMS},x),x)+\\
-\text{diff}(k_\text{MMS}*\text{diff}(T_\text{MMS},z),z)\tag{4}$$
+$$f_\text{MMS} = \text{diff}(k_\text{MMS}*\text{diff}(T_\text{MMS},x),x)\tag{4}$$
 
 and take $k_0=2$. The solution for $f_\text{MMS}$ can be obtained using [SymPy/python](https://www.sympy.org/en/index.html).
 
