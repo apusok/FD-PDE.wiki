@@ -2,7 +2,9 @@
 
 The temperature diffusion equation is given by 
 
-$$\rho c_p\frac{\partial T}{\partial t}-\nabla\cdot(k\nabla T) = f\tag{1}$$
+$$
+\rho c_p\frac{\partial T}{\partial t}-\nabla\cdot(k\nabla T) = f\tag{1}
+$$
 
 where $\rho$ is density, $c_p$ is heat capacity, $k$ is conductivity, $T$ is temperature, and $f$ is a source term.
 
