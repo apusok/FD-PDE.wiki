@@ -2,6 +2,8 @@
 
 This wiki covers the FD-PDE Framework developed for magma dynamics and other applications in geodynamics. The FD-PDE framework is built on top of [PETSc](https://www.mcs.anl.gov/petsc/), which provides access to fast, parallel objects for vectors, grids (DMs), and non-linear solvers. Currently, FD-PDE framework supports 1-D and 2-D applications.
 
+*Note:* use Safari or Firefox for best rendering of LaTeX equations in the tutorials, instead of Google Chrome.
+
 ## Contents
 1. **[Installation](./Installation)**
 2. **[User guide](./User_guide)**
