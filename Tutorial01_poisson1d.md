@@ -2,7 +2,9 @@
 
 Let's build the first FD-PDE model. The Poisson equation is among the most important equations in mathematical physics. It can be written as
 
-$$\nabla^2\phi = f \tag{1}$$ 
+```math
+\nabla^2\phi = f \tag{1}
+```
 
 Here, $\phi$ is an unknown function of space, $f$ is a known function of space, and $\nabla^2$ is the Laplace operator, or Laplacian. In one dimension, the Poisson equation is
 

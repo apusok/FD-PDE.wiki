@@ -6,7 +6,7 @@ Verification and Validation*, Roache, 1998). The idea behind is to manufacture a
 **Some restrictions:** The MMS functions must be smooth and differentiable, without singularities. The coefficients must also be chosen such that are physically reasonable (i.e., $k$ or coefficients representing viscosity should not be negative).
 
 ## MMS functions
-Let's modify slightly the Poisson equation in [Tutorial 1](./Tutorial01_poisson1d.tex) such that it becomes the steady-state temperature diffusion equation
+Let's modify slightly the Poisson equation in [Tutorial 1](./Tutorial01_poisson1d) such that it becomes the steady-state temperature diffusion equation
 
 $$\nabla\cdot(k\nabla T) = f\tag{1}$$
 
@@ -36,7 +36,7 @@ and applying MMS Dirichlet boundary conditions.
 ## Exercises
 **Ex 1.1**: What are the `FDPDE_ADVDIFF` coefficients for this problem?
 
-**Ex 1.2**: We will modify the code from [Tutorial 1](./Tutorial01_poisson1d.tex). Copy directory: `cp -r poisson_1d poisson_2d_MMS`. Rename the `.c` file as `poisson_2d_MMS.c` and change the name of executable in `Makefile`. Compile the program to make sure you did not introduce errors while working on the Makefile. 
+**Ex 1.2**: We will modify the code from [Tutorial 1](./Tutorial01_poisson1d). Copy directory: `cp -r poisson_1d poisson_2d_MMS`. Rename the `.c` file as `poisson_2d_MMS.c` and change the name of executable in `Makefile`. Compile the program to make sure you did not introduce errors while working on the Makefile. 
 
 **Ex 1.3**: Next we have to add the functions to calculate $k_\text{MMS}, T_\text{MMS}, f_\text{MMS}$. This is done in two steps with a SymPy script: 1) Run the python script `mms_poisson_2d.py` below for symbolic maths, 2) Copy the function definitions inside `poisson_2d_MMS.c`
 

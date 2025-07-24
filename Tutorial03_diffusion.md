@@ -6,7 +6,7 @@ $$\rho c_p\frac{\partial T}{\partial t}-\nabla\cdot(k\nabla T) = f\tag{1}$$
 
 where $\rho$ is density, $c_p$ is heat capacity, $k$ is conductivity, $T$ is temperature, and $f$ is a source term.
 
-In this tutorial, we will extend the problem in [Tutorial 2](./Tutorial02_poisson2d_mms.tex) to include the time derivative (i.e., time discretisation and a time loop). First modify the following to set the time-stepping and advection schemes
+In this tutorial, we will extend the problem in [Tutorial 2](./Tutorial02_poisson2d_mms) to include the time derivative (i.e., time discretisation and a time loop). First modify the following to set the time-stepping and advection schemes
 ```
 FDPDEEnthalpySetTimeStepSchemeType(fd,TS_CRANK_NICHOLSON);
 FDPDEEnthalpySetAdvectSchemeType(fd,ADV_FROMM);
@@ -28,7 +28,7 @@ while (istep <= nstep) {
 ```
 
 ## Exercises
-Hint: Use the code in [Tutorial 2](./Tutorial02_poisson2d_mms.tex) as a starting base for this tutorial.
+Hint: Use the code in [Tutorial 2](./Tutorial02_poisson2d_mms) as a starting base for this tutorial.
 
 **Ex 1.1**: Write a SymPy script and design synthetic (MMS) functions to $\rho, c_p, k, T$ and calculate $f$. Note that there are 3 basic variables now $t, x, z$.
 
