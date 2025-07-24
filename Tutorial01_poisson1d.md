@@ -62,7 +62,7 @@ touch Makefile
 - Compilation will throw errors because the code has `????` that need to be replaced in the exercises below.
 
 ## Exercise 2
-**Ex 2.1**: Inspect the structure of the code in `poisson_1d.c`. What does the `main()` function do? What other functions are in the code and what do they do? Where are they defined? 
+**Ex 2.1**: Open the files with [Visual Studio Code](https://code.visualstudio.com) (or another editor) and inspect the structure of the code in `poisson_1d.c`. What does the `main()` function do? What other functions are in the code and what do they do? Where are they defined? 
 
 **Ex 2.2**: Modify the function `FormBCList()` with the correct boundary conditions. Hint: 1) use the correct coordinates in the grid, 2) check FD-PDE test examples on how to set boundary conditions. 
 
@@ -81,6 +81,15 @@ touch Makefile
 `./poisson_1d -nx 50 -nz 50 -log_view -snes_monitor -ksp_monitor`
 
 Inspect the new output; in particular, in the section **Memory usage**, the column of Creations must equal the column of Destructions except for Viewer. Can you think why that might be the case?
+
+**Ex 2.7**: Visualize the numerical and analytical solutions with
+```
+python
+import dmstagoutput as dmout
+dmout.general_output_imshow('out_solution',None,'bilinear')
+dmout.general_output_imshow('out_analytical_solution',None,'bilinear')
+```
+You should obtain two .pdf files in the directory.
 
 **Ex 2.8**: Visualise the solution using python/Jupyter notebook. See example how to load data in [Convergence_Poisson_1d.ipynb](jupyter/Convergence_Poisson_1d.ipynb)
 
