@@ -93,7 +93,15 @@ and destroy before `PetscFinalize()` with
 ```
 PetscCall(PetscFree(usr));
 ```
-
+To pass the usr context to `FormBClist()` do the following
+1) Inside the function declare
+```
+UsrData     *usr = (UsrData*)ctx;
+```
+2) Modify the function handler
+```
+PetscCall(FDPDESetFunctionBCList(fd,FormBCList,NULL,usr)); 
+```
 
 - Initial conditions. Add output.
 
