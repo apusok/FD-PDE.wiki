@@ -22,7 +22,7 @@ where $\kappa = k/\rho c_p$ and $F=f/\rho c_p$. Now only 2 coefficients need to 
 
 - Update the MMS functions in the .c code, and add a dummy variable `t` for now.
 - You realize you need the following variables to discretize time: `dt, t, nt, istep`. Declare these variable and add user input commands for
-```
+```c
   PetscInt        nt, istep;
   PetscScalar     t, dt;
 
@@ -30,7 +30,7 @@ where $\kappa = k/\rho c_p$ and $F=f/\rho c_p$. Now only 2 coefficients need to 
   PetscCall(PetscOptionsGetScalar(NULL, NULL, "-dt", &dt, NULL));  
 ```
 Also it is good practice to initialize parameters with values
-```
+```c
 t  = 0.0;
 dt = 1e-2;
 nt = 100;
@@ -70,41 +70,55 @@ while (istep <= nt) {
 <> will need to be replaced with functions in the next steps. For now, make sure the syntax is correct for what is inside.
 1) Which objects are created inside the loop? Make sure you destroy them also inside the loop.
 2) Modify the output filenames such that they include the the time step. For example,
-```
+```c
 PetscCall(PetscSNPrintf(fout,sizeof(fout),"%s/%s_%d",fdir,"out_analytical_solution",istep));
 ``` 
 - User context. This is needed for `FormCoefficient()` and `FormBCList()` and can be passed anywhere in the code. Add this in the header
-```
+```c
 // User context
 typedef struct {
   PetscScalar  t;
 } UsrData;
 ```
 In the `main()` define a UsrData variable with
-```
+```c
 UsrData         *usr;
 ```
 Then allocate memory to usr immediately after `PetscInitialize()` 
-```
+```c
 // Allocate memory to application context
 PetscCall(PetscMalloc1(1, &usr)); 
 ```
 and destroy before `PetscFinalize()` with
-```
+```c
 PetscCall(PetscFree(usr));
 ```
 To pass the usr context to `FormBClist()` do the following
 1) Inside the function declare
-```
+```c
 UsrData     *usr = (UsrData*)ctx;
 ```
 2) Modify the function handler
-```
+```c
 PetscCall(FDPDESetFunctionBCList(fd,FormBCList,NULL,usr)); 
 ```
 You can do the exact same steps for `FormCoefficient()`.
 
-- Eq. (2) also requires initial conditions. Add output.
+- Eq. (2) also requires initial conditions. Use the following template and create two functions `SetInitialProfile()` and `SetInitialCoefficient()`:
+```c
+  // Initial conditions
+  PetscCall(FDPDEGetDM(fd, &dm)); 
+  PetscCall(FDPDEAdvDiffGetPrevSolution(fd,&xprev));
+  //PetscCall(SetInitialProfile(dm,xprev,usr->t));
+  PetscCall(VecDestroy(&xprev));
+
+  PetscCall(FDPDEGetCoefficient(fd,&dmcoeff,NULL));
+  PetscCall(FDPDEAdvDiffGetPrevCoefficient(fd,&xcoeffprev));
+  //PetscCall(SetInitialCoefficient(dmcoeff,xcoeffprev,usr->t));
+  PetscCall(VecDestroy(&xcoeffprev));
+
+```
+Add output for initial conditions.
 
 - Copy solution to previous timestep in the time loop just before updating `t`
 ```
