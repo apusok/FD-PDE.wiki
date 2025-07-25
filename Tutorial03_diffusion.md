@@ -6,35 +6,72 @@ $$\rho c_p\frac{\partial T}{\partial t}-\nabla\cdot(k\nabla T) = f\tag{1}$$
 
 where $\rho$ is density, $c_p$ is heat capacity, $k$ is conductivity, $T$ is temperature, and $f$ is a source term.
 
-In this tutorial, we will extend the problem in [Tutorial 2](./Tutorial02_poisson2d_mms) to include the time derivative (i.e., time discretisation and a time loop). First modify the following to set the time-stepping and advection schemes
+In this tutorial, we will extend the problem in [Tutorial 2](./Tutorial02_poisson2d_mms) to include the time derivative (i.e., time discretisation and a time loop). It is helpful to look at similar tests in `test_advdiff_advtime.c` and `test_advdiff_mms_convergence.c`.
+
+## Exercises
+Hint: Use the code in [Tutorial 2](./Tutorial02_poisson2d_mms) as a starting base for this tutorial.
+
+**Ex 1.1**: Divide the equation by $\rho c_p$ such that you have 
+$$\frac{\partial T}{\partial t}-\nabla\cdot(\kappa\nabla T) = F\tag{2}$$
+
+where $\kappa = k/\rho c_p$ and $F=f/\rho c_p$. Now only 2 coefficients need to be given MMS functions. What are the `FDPDE_ADVDIFF` coefficients for this problem?
+
+**Ex 1.2**: Write a SymPy script and design synthetic (MMS) functions to $\kappa, T$ and calculate $F$. Note that there are 3 basic variables now $t, x, z$. 
+
+**Ex 1.3**: Create a new FD-PDE application called `diffusion_2d_MMS`, change the names and compile.
+
+- Update the MMS functions in the .c code, and add a dummy variable `t` for now.
+- You realize you need the following variables to discretize time: `dt, t, nt, istep`. Declare these variable and add user input commands for
+```
+  PetscInt        nt, istep;
+  PetscScalar     t, dt;
+
+  PetscCall(PetscOptionsGetInt(NULL, NULL, "-nt", &nt, NULL));
+  PetscCall(PetscOptionsGetScalar(NULL, NULL, "-dt", &dt, NULL));  
+```
+Also it is good practice to initialize parameters with values
+```
+t  = 0.0;
+dt = 1e-2;
+nt = 100;
+```
+- Change the time-stepping and advection schemes
 ```
 FDPDEEnthalpySetTimeStepSchemeType(fd,TS_CRANK_NICHOLSON);
 FDPDEEnthalpySetAdvectSchemeType(fd,ADV_FROMM);
 ```
 Crank-Nicholson is a semi-implicit time-stepping scheme that is second-order accurate, and Fromm is a second order advection scheme.
 
-Then modify the snippet below to include a time loop in your code
+- Then modify the snippet below to include a time loop in your code
 ```c
 istep = 0;
+// Initial conditions
+<>
+
 // Time loop
-while (istep <= nstep) {
+while (istep <= nt) {
+  // calculate numerical solution at t
   FDPDESolve(fd,NULL);
   FDPDEGetSolution(fd,&x);
-  -> copy solution to old_solution
-  -> calculate MMS solution at t(istep)
-  -> calculate error norms at t(istep)
-  -> output solution
+
+  // copy solution to previous timesteps
+  <>
+
+  // calculate MMS solution at t
+  // calculate error norms at t
+  // output solution
+
+  // clean-up
+
+  // update time
+  t += dt;
 }
 ```
+You will need to fill <> with functions. 
 
-## Exercises
-Hint: Use the code in [Tutorial 2](./Tutorial02_poisson2d_mms) as a starting base for this tutorial.
 
-**Ex 1.1**: Write a SymPy script and design synthetic (MMS) functions to $\rho, c_p, k, T$ and calculate $f$. Note that there are 3 basic variables now $t, x, z$.
+Use some of the examples in `tests/`.
 
-**Ex 1.2**: What are the `FDPDE_ADVDIFF` coefficients for this problem?
-
-**Ex 1.3**: Create a new FD-PDE application called `diffusion_2d_MMS`. Implement this new problem. You will have to specify a time-stepping scheme and implement the parameters needed for time-stepping. Use some of the examples in `tests/`.
 
 **Ex 1.4**: Perform a spatial error convergence test: keep $\Delta t$ constant and vary $N$ (number of cells $n_x=n_z=N$). Analyze the error at same end time $t_\text{max}=Nt*\Delta t$. What is the slope when you plot $\log_{10}E$ versus $\log_{10}\Delta x$?
 
