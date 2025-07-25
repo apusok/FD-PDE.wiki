@@ -102,10 +102,22 @@ UsrData     *usr = (UsrData*)ctx;
 ```
 PetscCall(FDPDESetFunctionBCList(fd,FormBCList,NULL,usr)); 
 ```
+You can do the exact same steps for `FormCoefficient()`.
 
-- Initial conditions. Add output.
+- Eq. (2) also requires initial conditions. Add output.
 
-- Copy solution to previous timestep.
+- Copy solution to previous timestep in the time loop just before updating `t`
+```
+// Copy solution to previous solution
+PetscCall(FDPDEAdvDiffGetPrevSolution(fd,&xprev));
+PetscCall(VecCopy(x,xprev));
+PetscCall(VecDestroy(&xprev));
+
+PetscCall(FDPDEGetCoefficient(fd,&dmcoeff,&coeff));
+PetscCall(FDPDEAdvDiffGetPrevCoefficient(fd,&coeffprev));
+PetscCall(VecCopy(coeff,coeffprev));
+PetscCall(VecDestroy(&coeffprev));
+```
 
 - Fix compilation errors. Run with
 ```
