@@ -39,6 +39,9 @@ nt = 100;
 ```
 FDPDEEnthalpySetTimeStepSchemeType(fd,TS_CRANK_NICHOLSON);
 FDPDEEnthalpySetAdvectSchemeType(fd,ADV_FROMM);
+
+// Set timestep
+PetscCall(FDPDEAdvDiffSetTimestep(fd,dt));
 ```
 Crank-Nicholson is a semi-implicit time-stepping scheme that is second-order accurate, and Fromm is a second order advection scheme.
 
@@ -118,10 +121,11 @@ You can do the exact same steps for `FormCoefficient()`.
   PetscCall(VecDestroy(&xcoeffprev));
 
 ```
+`SetInitialProfile()` should be similar to `ComputeAnalyticalSolution()` and `SetInitialCoefficient()` should be similar to 
 Add output for initial conditions.
 
 - Copy solution to previous timestep in the time loop just before updating `t`
-```
+```c
 // Copy solution to previous solution
 PetscCall(FDPDEAdvDiffGetPrevSolution(fd,&xprev));
 PetscCall(VecCopy(x,xprev));
