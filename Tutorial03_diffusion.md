@@ -6,7 +6,7 @@ $$\rho c_p\frac{\partial T}{\partial t}-\nabla\cdot(k\nabla T) = f\tag{1}$$
 
 where $\rho$ is density, $c_p$ is heat capacity, $k$ is conductivity, $T$ is temperature, and $f$ is a source term.
 
-In this tutorial, we will extend the problem in [Tutorial 2](./Tutorial02_poisson2d_mms) to include the time derivative (i.e., time discretisation and a time loop). It is helpful to look at similar tests in `test_advdiff_advtime.c` and `test_advdiff_mms_convergence.c`.
+In this tutorial, we will extend the problem in [Tutorial 2](./Tutorial02_poisson2d_mms) to include the time derivative (i.e., time discretisation and a time loop). Use some of the examples in `tests/`, for example, `test_advdiff_advtime.c` and `test_advdiff_mms_convergence.c`.
 
 ## Exercises
 Hint: Use the code in [Tutorial 2](./Tutorial02_poisson2d_mms) as a starting base for this tutorial.
@@ -67,11 +67,43 @@ while (istep <= nt) {
   t += dt;
 }
 ```
-You will need to fill <> with functions. 
+<> will need to be replaced with functions in the next steps. For now, make sure the syntax is correct for what is inside.
+1) Which objects are created inside the loop? Make sure you destroy them also inside the loop.
+2) Modify the output filenames such that they include the the time step. For example,
+```
+PetscCall(PetscSNPrintf(fout,sizeof(fout),"%s/%s_%d",fdir,"out_analytical_solution",istep));
+``` 
+- User context. This is needed for `FormCoefficient()` and `FormBCList()` and can be passed anywhere in the code. Add this in the header
+```
+// User context
+typedef struct {
+  PetscScalar  t;
+} UsrData;
+```
 
+- Initial conditions. Add output.
 
-Use some of the examples in `tests/`.
+- Copy solution to previous timestep.
 
+- Fix compilation errors. Run with
+```
+./diffusion_2d -nt 0 -log_view
+```
+and check initial conditions and whether memory allocation was done correctly in the code.
+
+Then run for 1 timestep
+```
+./diffusion_2d -nt 1 -log_view
+```
+and check again the output and whether memory allocation was done correctly in the code. If everything looks good, you can run a longer time loop and higher resolution and investigate the output.
+```
+./diffusion_2d -nt 100 -nx 50 -nz 50 -log_view
+```
+For the next steps you might want to output only the last time step with 
+```
+if (istep % nt == 0 ) {
+}
+```
 
 **Ex 1.4**: Perform a spatial error convergence test: keep $\Delta t$ constant and vary $N$ (number of cells $n_x=n_z=N$). Analyze the error at same end time $t_\text{max}=Nt*\Delta t$. What is the slope when you plot $\log_{10}E$ versus $\log_{10}\Delta x$?
 
