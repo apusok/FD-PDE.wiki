@@ -80,6 +80,20 @@ typedef struct {
   PetscScalar  t;
 } UsrData;
 ```
+In the `main()` define a UsrData variable with
+```
+UsrData         *usr;
+```
+Then allocate memory to usr immediately after `PetscInitialize()` 
+```
+// Allocate memory to application context
+PetscCall(PetscMalloc1(1, &usr)); 
+```
+and destroy before `PetscFinalize()` with
+```
+PetscCall(PetscFree(usr));
+```
+
 
 - Initial conditions. Add output.
 
