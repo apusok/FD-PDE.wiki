@@ -15,7 +15,11 @@ $$\frac{\partial T}{\partial t}-\nabla\cdot(\kappa\nabla T) = F\tag{2}$$
 
 where $\kappa = k/\rho c_p$ would be diffusivity and $F=f/\rho c_p$ is the source term. We can also assume Eq. (2) has been scaled, such that $T\in [-1,1]$ and only 2 coefficients need to be given MMS functions. What are the `FDPDE_ADVDIFF` coefficients for this problem?
 
-**Ex 1.2**: Write a SymPy script and design synthetic (MMS) functions to $\kappa, T$ and calculate $F$. Note that there are 3 basic variables now $t, x, z$. 
+**Ex 1.2**: Write a SymPy script with the synthetic (MMS) functions for $\kappa, T$ below and calculate $F$. Note that there are 3 basic variables now $t, x, z$. 
+
+$$\kappa_\text{MMS} = 1.0 \tag{3}$$
+
+$$T_\text{MMS} = \cos(2\pi x)\sin(2 \pi z)t^5 \tag{4}$$
 
 **Ex 1.3**: Create a new FD-PDE application called `diffusion_2d_MMS`, based on [Tutorial 2](./Tutorial02_poisson2d_mms), change the names and compile.
 
@@ -31,7 +35,7 @@ where $\kappa = k/\rho c_p$ would be diffusivity and $F=f/\rho c_p$ is the sourc
 Also it is good practice to initialize all parameters with default values
 ```c
 t  = 0.0;
-dt = 1e-2;
+dt = 1e-4;
 nt = 1;
 ```
 - Next, change the time-stepping and advection schemes
@@ -149,17 +153,10 @@ and check again the output and whether memory allocation was done correctly in t
 ```
 ./diffusion_2d -nt 10 -nx 50 -nz 50 -log_view -snes_monitor -ksp_monitor
 ```
-For the next steps you might want to output only the last time step with 
-```
-if (istep % nt == 0 ) {
-}
-```
 
-**Ex 1.4**: Perform a spatial error convergence test: keep $\Delta t$ constant and vary $N$ (number of cells $n_x=n_z=N$). Analyze the error at same end time $t_\text{max}=Nt*\Delta t$ in similar way as in [Tutorial 2](./Tutorial02_poisson2d_mms). What is the slope when you plot $\log_{10}E$ versus $\log_{10}\Delta x$?
+**Ex 1.4**: Perform a spatial-temporal error convergence test: keep $\Delta x$ constant (i.e., $nx=50$), vary $Nt=[10, 20, 100, 200]$ and $\Delta t$, such that you analyze the error at same end time $t_\text{max}=10^{-3}$. What is the slope when you plot $\log_{10}E$ versus $\log_{10}\Delta t$?
 
-**Ex 1.5**: Perform a temporal error convergence test: keep $\Delta x, t_\text{max}$ constant and vary $Nt$. Analyze the error at same end time $t_\text{max}$. What is the slope when you plot $\log_{10}E$ versus $\log_{10}\Delta t$?
-
-The spatial-temporal errors (L2-norm in time and space) are defined as in Eq. 2.5.8 on page 23 in [FD-PDE Benchmarks](https://drive.google.com/file/d/1eMRSPnwmhr6tx4p1jTDj8rqTavWykSwH/view?usp=sharing).
+The spatial-temporal error (L2-norm in time and space) is defined as in Eq. 2.5.8 on page 23 in [FD-PDE Benchmarks](https://drive.google.com/file/d/1eMRSPnwmhr6tx4p1jTDj8rqTavWykSwH/view?usp=sharing).
 
 
 **Back to [Tutorials](./Tutorials)**\
