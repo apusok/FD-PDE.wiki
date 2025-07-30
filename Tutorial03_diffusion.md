@@ -40,8 +40,8 @@ nt = 1;
 ```
 - Next, change the time-stepping and advection schemes
 ```c
-FDPDEEnthalpySetTimeStepSchemeType(fd,TS_CRANK_NICHOLSON);
-FDPDEEnthalpySetAdvectSchemeType(fd,ADV_FROMM);
+FDPDEAdvDiffSetTimeStepSchemeType(fd,TS_CRANK_NICHOLSON);
+FDPDEAdvDiffSetAdvectSchemeType(fd,ADV_FROMM);
 
 // Set timestep
 PetscCall(FDPDEAdvDiffSetTimestep(fd,dt));
